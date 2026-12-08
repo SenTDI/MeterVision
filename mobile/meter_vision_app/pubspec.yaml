@@ -1,0 +1,33 @@
+name: meter_vision_app
+description: "A new Flutter project."
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  equatable: ^2.0.5
+  flutter_bloc: ^9.1.1
+  camera: ^0.11.2+1
+  image_picker: ^1.1.2
+  permission_handler: ^11.3.1
+  flutter_svg: ^2.2.2
+  shared_preferences: ^2.5.6
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+
+  uses-material-design: true
+  assets:
+   - lib/assets/images/
