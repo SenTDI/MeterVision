@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+
+# OCR research temporary outputs
+research/ocr_probe/probe_output/
+research/ocr_probe/debug_geo/
