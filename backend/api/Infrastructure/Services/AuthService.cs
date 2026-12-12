@@ -20,7 +20,7 @@ public class AuthService(IUserRepository _userRepository, ILogger<AuthService> _
         }
         catch (UserNotFoundException ex)
         {
-            _logger.LogError(ex, "Сбой аутентификации пользователя User=[{username}:{password}]", Username, Password);
+            _logger.LogError(ex, "Сбой аутентификации пользователя User=[{username}]", Username);
             throw;
         }
         throw new IncorrectPasswordException("Неверный пароль или пользователь не найден.");
