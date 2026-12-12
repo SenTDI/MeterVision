@@ -1,4 +1,4 @@
-using MeterVision.Api.Application.Abstractions.Repositories;
+using MeterVision.Api.Application.Abstractions.Services;
 
 namespace MeterVision.Api.Application.Abstractions.Exceptions;
 
@@ -6,8 +6,8 @@ namespace MeterVision.Api.Application.Abstractions.Exceptions;
 /// Исключение, сигнализирующее о том, что произошла ошибка аутентификации.
 /// </summary>
 /// <remarks>
-/// Бросается реализацией <see cref="IUserRepository"/> при попытке получить
-/// пароль по идентификатору или имени, если пароль неверный.
+/// Бросается реализацией <see cref="IAuthService"/> при попытке аутентификации
+/// с неверным паролем.
 /// </remarks>
 public class IncorrectPasswordException : Exception
 {
